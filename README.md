@@ -81,4 +81,4 @@ python main.py
 Vous pouvez modifier le bloc `if __name__ == "__main__":` dans `main.py` pour isoler certaines sections.
 
 ---
-*Développé dans le cadre du module SMA - S8.*
+*Développé dans le cadre du module SMA - S8.- ZAKARIAE EL HADDOUCHI*
