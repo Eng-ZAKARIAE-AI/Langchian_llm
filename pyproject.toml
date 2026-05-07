@@ -1,0 +1,19 @@
+[project]
+name = "tp8"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "langchain",
+    "langchain-openai",
+    "langchain-community",
+    "langchain-experimental",
+    "langgraph",
+    "duckduckgo-search",
+    "tavily-python",
+    "faiss-cpu",
+    "pydantic",
+    "python-dotenv",
+    "IPython",
+]
